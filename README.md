@@ -166,23 +166,23 @@ Pruebas adicionales recomendadas, no acreditadas por las capturas: pregunta ambi
 
 ### Canvas completo
 
-![Workflow completo](capturas/01-workflow-completo.png)
+![Workflow completo](01-workflow-completo.png)
 
 ### Indexación RAG en Supabase
 
-![Dos fragmentos con 768 dimensiones](capturas/02-indexacion-rag.png)
+![Dos fragmentos con 768 dimensiones](02-indexacion-rag.png)
 
 ### Consultas informativas exitosas
 
-![Respuestas sobre pádel y spinning](capturas/03-consulta-exitosa.png)
+![Respuestas sobre pádel y spinning](03-consulta-exitosa.png)
 
 ### Registro de consultas
 
-![Tres registros en Google Sheets](capturas/04-registro-consultas.png)
+![Tres registros en Google Sheets](04-registro-consultas.png)
 
 ### Derivación a revisión humana
 
-![Ejecución exitosa y decisión DERIVAR](capturas/05-derivacion.png)
+![Ejecución exitosa y decisión DERIVAR](05-derivacion.png)
 
 ## 8. Archivos del repositorio
 
